@@ -4,7 +4,7 @@ Detects tomato leaf diseases from a photo of a leaf. A ResNet-50 model, fine-tun
 
 ## Project Context and My Role
 
-This is a team college project built by Anjan Thakur, Gaurav Chaudhary and me (Allen Nadar). Credit for the project belongs to all three of us.
+This is a team college project built by Anjan Thakur, Gaurav Choithramani and me (Allen Nadar). Credit for the project belongs to all three of us.
 
 **My role (Allen Nadar):**
 
